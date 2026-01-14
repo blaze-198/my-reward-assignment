@@ -1,0 +1,4 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{"name":"Bangalore","population":12000000,"country":"India"}

@@ -1,6 +1,6 @@
 # Go City Client
 
-![Build Status](https://github.com/shivamkumarrai/my-reward-assignment/actions/workflows/ci.yml/badge.svg)
+![Build Status](https://github.com/blaze-198/my-reward-assignment/actions/workflows/ci.yml/badge.svg)
 
 A Go module that fetches city information from an HTTP API endpoint. Built with testability in mind using [httpmatter](https://github.com/therewardstore/httpmatter) for HTTP mocking.
 
